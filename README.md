@@ -5,7 +5,7 @@
 Здесь общее описание...
 
 ## Команда
-Bakhapov Yryskeldi - DevOps
+Bakhapov Yryskeldi - DevOps Engineer
 
 ## Стек технологий
 Здесь технологии...
