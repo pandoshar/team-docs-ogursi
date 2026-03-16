@@ -5,8 +5,8 @@
 Здесь общее описание...
 
 ## Команда
+Askarbekov Adilet - DevOps
 Bakhapov Yryskeldi - DevOps
-
 ## Стек технологий
 Здесь технологии...
 Docker, Linux
